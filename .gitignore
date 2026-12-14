@@ -2,10 +2,12 @@
 # ------------
 Icon
 .DS_Store
+prepros.config
 
 # Temporary files
 # ---------------
 /assets/*
+!/assets/dist/
 /site/*
 /content/*
 /media/*
